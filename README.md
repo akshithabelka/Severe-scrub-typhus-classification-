@@ -1,224 +1,97 @@
-\# Severe Scrub Typhus Classification Using Machine Learning
+# 🩺 Severe Scrub Typhus Classification Using Machine Learning
 
+<p align="center">
+  <strong>A Machine Learning Approach to Predicting Scrub Typhus Severity</strong>
+</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-Classification-orange" />
+  <img src="https://img.shields.io/badge/Scikit--learn-ML-yellow?logo=scikitlearn" />
+  <img src="https://img.shields.io/badge/Project-Academic-success" />
+</p>
 
-\## Project Overview
+## 📌 Project Overview
 
-This project focuses on predicting the severity of Scrub Typhus using machine learning classification algorithms. It analyzes clinical and laboratory features to classify patients into severe and non-severe categories.
+Scrub typhus is an infectious disease that can lead to serious complications if not identified and managed appropriately.
 
+This project applies **supervised machine learning classification algorithms** to clinical and laboratory data to predict the severity of scrub typhus cases.
 
+The objective is to classify patients into two categories:
 
-The objective is to explore how machine learning can support research into early identification of severe cases.
+- **Class 0 – Non-Severe**
+- **Class 1 – Severe**
 
+The project explores data preprocessing, exploratory data analysis, class imbalance handling, model development, hyperparameter tuning, and performance evaluation.
 
+> **Note:** This project predicts disease severity among the available patient records. It does not diagnose scrub typhus.
 
-\## Objectives
+## 🎯 Project Objectives
 
-\- Perform data preprocessing and exploratory data analysis.
+- Analyze clinical and laboratory features through Exploratory Data Analysis (EDA).
+- Prepare the dataset through preprocessing and feature transformation.
+- Address class imbalance using SMOTE.
+- Implement and compare multiple machine learning classifiers.
+- Tune advanced models to improve classification performance.
+- Evaluate models using metrics suitable for imbalanced classification problems.
 
-\- Handle missing values and class imbalance.
+## 📊 Dataset Overview
 
-\- Implement multiple machine learning classification algorithms.
-
-\- Compare baseline and advanced models.
-
-\- Evaluate models using classification metrics and visualizations.
-
-
-
-\## Technologies Used
-
-\- \*\*Programming Language:\*\* Python
-
-\- \*\*Libraries:\*\* Pandas, NumPy, Scikit-learn, Imbalanced-learn, XGBoost, Matplotlib
-
-\- \*\*Environment:\*\* Jupyter Notebook
-
-
-
-\## Machine Learning Algorithms
-
-
-
-\### Baseline Models
-
-\- Logistic Regression
-
-\- K-Nearest Neighbors (KNN)
-
-\- Decision Tree
-
-\- Random Forest
-
-\- Support Vector Machine (SVM)
-
-
-
-\### Advanced Models
-
-\- Random Forest
-
-\- Gradient Boosting
-
-\- XGBoost
-
-
-
-\## Project Workflow
-
-1\. Data Loading
-
-2\. Data Cleaning and Preprocessing
-
-3\. Exploratory Data Analysis (EDA)
-
-4\. Feature Selection and Scaling
-
-5\. Handling Class Imbalance using SMOTE
-
-6\. Baseline Model Implementation
-
-7\. Advanced Model Implementation
-
-8\. Model Evaluation and Comparison
-
-
-
-\## Evaluation Metrics
-
-\- Accuracy
-
-\- Precision
-
-\- Recall (Sensitivity)
-
-\- Specificity
-
-\- F1-Score
-
-\- ROC-AUC
-
-
-
-\## Project Structure
-
-
-
-```text
-
-Severe\_Scrub\_Typhus\_Classification/
-
-│
-
-├── data/           # Dataset and processed data
-
-├── models/         # Saved machine learning models
-
-├── notebooks/      # EDA and model implementation
-
-├── reports/        # Project reports
-
-├── results/        # Evaluation metrics and plots
-
-├── src/            # Python implementation scripts
-
-├── .gitignore
-
-└── README.md
-
-```
-
-
-
-\## Results
-
-The advanced XGBoost model achieved the following results in the evaluated test set:
-
-
-
-| Metric | Score |
-
+| Description | Value |
 |---|---:|
+| Total records | 256 |
+| Total features/columns | 49 |
+| Non-Severe cases (Class 0) | 204 |
+| Severe cases (Class 1) | 52 |
+| Missing values | 0 |
+| Duplicate records | 0 |
 
-| Accuracy | 80.77% |
+### Class Distribution
 
-| Sensitivity | 45.45% |
+- Non-Severe: 79.69%
+- Severe: 20.31%
 
-| Specificity | 90.24% |
+The dataset has an imbalanced target distribution, with fewer severe cases. Therefore, accuracy alone is not sufficient to assess model performance.
 
-| F1-Score | 0.50 |
+## 🛠️ Technologies Used
 
-| ROC-AUC | 0.8271 |
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| Pandas | Data manipulation |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Machine learning algorithms |
+| Imbalanced-learn | SMOTE |
+| XGBoost | Gradient boosting classifier |
+| Jupyter Notebook | Development and experimentation |
 
+## ⚙️ Project Workflow
 
+1. **Data Loading** – Import the clinical dataset.
+2. **Data Preprocessing** – Inspect data types, identify relevant features, and prepare the data.
+3. **Exploratory Data Analysis** – Study distributions, feature relationships, and class imbalance.
+4. **Feature Preparation** – Apply encoding and scaling where required.
+5. **Class Imbalance Handling** – Apply SMOTE to address minority-class representation during training.
+6. **Baseline Model Development** – Train and evaluate traditional classification algorithms.
+7. **Advanced Model Development** – Implement and tune ensemble-based classifiers.
+8. **Performance Evaluation** – Compare models using multiple classification metrics.
 
-These results show the importance of evaluating sensitivity alongside accuracy, particularly when identifying severe cases.
+## 🤖 Machine Learning Models
 
+### Baseline Models
 
+- Logistic Regression
+- K-Nearest Neighbors (KNN)
+- Decision Tree
+- Random Forest
+- Support Vector Machine (SVM)
 
-\## How to Run the Project
+### Advanced Models
 
+- Tuned Random Forest
+- Gradient Boosting
+- XGBoost
 
-
-1\. Clone the repository:
-
-
-
-```bash
-
-git clone https://github.com/YOUR-USERNAME/Severe\_Scrub\_Typhus\_Classification.git
-
-```
-
-
-
-2\. Navigate to the project directory:
-
-
-
-```bash
-
-cd Severe\_Scrub\_Typhus\_Classification
-
-```
-
-
-
-3\. Install the required dependencies:
-
-
-
-```bash
-
-pip install pandas numpy scikit-learn imbalanced-learn xgboost matplotlib seaborn openpyxl joblib jupyter
-
-```
-
-
-
-4\. Open the notebooks:
-
-
-
-```bash
-
-jupyter notebook
-
-```
-
-
-
-\## Disclaimer
-
-This project is developed for academic and research purposes only. The models are experimental and are not intended for clinical diagnosis or medical decision-making.
-
-
-
-\## Author
-
-\*\*Akshitha Belka\*\*
-
-
-
-GitHub: https://github.com/akshithabelka
-
+## 📈
